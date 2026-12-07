@@ -2,17 +2,11 @@
 
 **A Business Analytics Project | Project Lead | Spatial-Temporal Data Analysis**
 
-\<p align="center">
-&#x20; \<img src="images/project-banner.png" width="100%" alt="Vinasun Taxi Analytics Project Banner">
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat\&logo=scikitlearn\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/Business-Analytics-blue](https://img.shields.io/badge/Business-Analytics-blue)">
-&#x20; \<img src="[https://img.shields.io/badge/Algorithm-ST--DBSCAN-green](https://img.shields.io/badge/Algorithm-ST--DBSCAN-green)">
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![ST-DBSCAN](https://img.shields.io/badge/Algorithm-ST--DBSCAN-green)
+![Transportation](https://img.shields.io/badge/Domain-Transportation-blue)
 
 ## 📌 1. Project Overview
 
@@ -161,37 +155,26 @@ The proposed architecture integrates data processing, centralized storage, spati
 
 The project focuses on translating clustering outputs into actionable operational insights.
 
-### 7.1 Taxi Demand Heatmap
+### 7.1 ST-DBSCAN Clustering Results
 
-\<p align="center">
-&#x20; \<img src="images/taxi-demand-heatmap.png" width="100%" alt="Taxi Demand Heatmap">
-\</p>
+The clustering analysis identifies spatial-temporal groups of taxi pickup locations and provides insights into demand concentration.
 
-Visualizes the geographical distribution of taxi pickup demand and highlights areas with high pickup density.
+![ST-DBSCAN Clustering Results](images/st-dbscan-results.png)
 
-### 7.2 ST-DBSCAN Clustering Results
+### 7.2 Interactive Hotspot Map
 
-\<p align="center">
-&#x20; \<img src="images/st-dbscan-clusters.png" width="100%" alt="ST-DBSCAN Clustering Results">
-\</p>
+The interactive map visualizes pickup density, detected ST-DBSCAN clusters, and representative Density Centers.
 
-Displays spatial clusters identified by ST-DBSCAN, supporting the analysis of demand concentration.
+![Interactive Taxi Hotspot Map](images/interactive-hotspot-map.png)
 
-### 7.3 Temporal Demand Analysis
+### 7.3 Proposed System Architecture
 
-\<p align="center">
-&#x20; \<img src="images/temporal-demand-analysis.png" width="100%" alt="Temporal Demand Analysis">
-\</p>
+The following diagram illustrates the proposed architecture for integrating data processing, spatial-temporal analytics, and fleet dispatch support.
+
+![Proposed System Architecture](images/system-architecture.png)
 
 Examines demand distribution across time periods to identify recurring peak-demand patterns.
 
-### 7.4 Interactive Hotspot Map
-
-\<p align="center">   \<img src="images/interactive-hotspot-map.png" width="100%" alt="Interactive Hotspot Map"> \</p>
-
-The proposed visualization integrates hotspot locations, cluster centers, and demand intensity to support operational decision-making.
-
-*Replace these image placeholders with actual outputs generated from the project notebook.*
 
 ## 💡 8. Business Recommendations
 
