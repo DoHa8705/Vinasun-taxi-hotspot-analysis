@@ -223,29 +223,16 @@ vinasun-taxi-hotspot-analysis/
 ├── notebooks/
 │   └── st_dbscan_vinasun.ipynb
 │
-├── src/
-│   └── st_dbscan.py
-│
 ├── data/
-│   └── README.md
-│
-├── outputs/
-│   ├── st_dbscan_map.html
-│   ├── clustering_results.png
-│   └── hotspot_summary.xlsx
-│
+│   └── data_vinasun.xlsx (giả định)
+|
 ├── images/
-│   ├── project-banner.png
 │   ├── system-architecture.png
-│   ├── taxi-demand-heatmap.png
-│   ├── st-dbscan-clusters.png
-│   ├── temporal-demand-analysis.png
-│   └── interactive-hotspot-map.png
+│   ├── interactive-hotpos-map.pgn
+│   ├── st-dbscan - results.pgn
 │
 ├── docs/
 │   └── project-proposal.pdf
-│
-├── requirements.txt
 └── .gitignore
 ```
 
